@@ -1,8 +1,8 @@
 {
   "channel": "beta",
-  "version": "1.0.0-beta.13",
-  "build": 143,
-  "url": "https://github.com/ElmuUuU/quark-releases/releases/download/v1.0.0-beta.13/Quark-macos-unsigned-1.0.0-beta.13.zip",
-  "size": 17838807,
-  "sha256": "f0bd0c054e7e3fd393e02b93e7bb44126f57eee6f78787ca3b8ff252fc9a340c"
+  "version": "1.0.0-beta.14",
+  "build": 345,
+  "url": "https://github.com/ElmuUuU/quark-releases/releases/download/v1.0.0-beta.14/Quark-macos-unsigned-1.0.0-beta.14.zip",
+  "size": 27473874,
+  "sha256": "d898a2a399a23672410c446d017294666d26c24ff40d684fa4cc39243f4ff16e"
 }
